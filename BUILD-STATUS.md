@@ -4,7 +4,7 @@
 - Repo: https://github.com/Sidik9991/makefun-skip-meeting-excuse
 - Bounty: The Funniest Excuse for Skipping a Meeting — single funniest line, excuse for skipping a meeting. Gate: 1–140 chars, UTF-8, non-blank. Prizes $1.18 / $0.82 (top 2). Deadline 2026-12-01T15:30Z (22:30 WIB 1 Des).
 - Fee: none (API `entry_fee: null`). Quota: first checked `can_submit: false` (account reputation limit, "not fixed for good"); re-checked ~23:1x WIB the same evening → `can_submit: true`, day left 5/5 — so the build proceeded.
-- Status: **BUILT, UJI passed — ready to bundle/check/submit.**
+- Status: **BUILT, UJI passed — NOT YET bundled/checked/submitted.** Builder subagent's usage rows attach only after its run completes (kit rule: a subagent does not bundle/submit). Parent bundles+submits per `~/workspace/makefun-monday-batch/HANDOFF-bundle-submit.md`. Builder agent_id `4e8a79f6-9673-45ba-a0ee-cd6636aaab05`.
 
 ## Entry
 
